@@ -1,7 +1,7 @@
-- [ ] Five video classification methods implemented in Keras and TensorFlow
+- [X] Five video classification methods implemented in Keras and TensorFlow
 <br>https://blog.coast.ai/five-video-classification-methods-implemented-in-keras-and-tensorflow-99cad29cc0b5
 
-- [ ] Extraction and Classification of Diving Clips from Continuous Video Footage
+- [X] Extraction and Classification of Diving Clips from Continuous Video Footage
 <br>https://openaccess.thecvf.com/content_cvpr_2017_workshops/w2/papers/Nibali_Extraction_and_Classification_CVPR_2017_paper.pdf
 
 - [ ] Classifying sport videos with deep neural networks
@@ -15,3 +15,5 @@
 
 - [ ] Recognising Action as Clouds of Space-Time Interest Points
 <br>https://www.researchgate.net/publication/221362619_Recognising_action_as_clouds_of_space-time_interest_points
+- [ ] Dropout: A Simple Way to Prevent Neural Networks from Overfitting
+https://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf
