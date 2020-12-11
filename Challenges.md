@@ -1,5 +1,3 @@
-## Challenges
-
 **Dual priorities: object classification and localization** 
 * The goal is not only the object detection, but also the object localization, to determine the object’s position.
 * To address this issue, researchers most often use a multi-task loss function to penalize both misclassifications and localization errors.
