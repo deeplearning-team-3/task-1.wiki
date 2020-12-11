@@ -5,7 +5,8 @@
 3. [[Challenges]] 
 4. [[Parameter explanation]]
 5. [[Methods to avoid overfitting]]
-6. [[List of references]]
+6. [[Model planning]]
+7. [[List of references]]
 
 # Distribution of roles
 
