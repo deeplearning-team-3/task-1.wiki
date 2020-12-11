@@ -1,0 +1,6 @@
+1. [Home](https://github.com/deeplearning-team-3/task-1/wiki)
+2. [Domain Description] (https://github.com/deeplearning-team-3/task-1/wiki/Domain-description)
+3. [Challenges] (https://github.com/deeplearning-team-3/task-1/wiki/Challenges)
+4. [Parameter Explanation] (https://github.com/deeplearning-team-3/task-1/wiki/Parameter-explanation)
+5. [Methods to Avoid Overfitting] (https://github.com/deeplearning-team-3/task-1/wiki/Methods-to-avoid-overfitting)
+6. [List of References] (https://github.com/deeplearning-team-3/task-1/wiki/List-of-references)
