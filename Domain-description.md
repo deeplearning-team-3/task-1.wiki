@@ -1,0 +1,9 @@
+Extracting useful information from video data has become more important in recent years due to the increasing abundance of video data and the low cost of data storage. Much research in this area is compartmentalized into either solving action recognition and classification where the algorithm predicts a discrete class label of actions, or object tracking, where continuous pixel coordinates are predicted through time. However, applications in the sports domain often require both problems to be solved together in order to formulate a useful system.
+
+The ultimate purpose of object detection is to locate important items, draw rectangular bounding boxes around them, and determine the class of each item discovered. Applications of object detection arise in many different fields including detecting pedestrians for self-driving cars, monitoring agricultural crops, and even real-time ball tracking for sports.
+
+The discrimination over different timespans when recognizing actions in videos presents three main levels of difficulty. Static representations are sufficient for recognizing objects in single video frames. Short term motion representations are the next level of difficulty and are sufficient if two classes have the same objects but different short term actions. The third level of difficulty is the representation of video dynamics. This level is sufficient for differentiation of classes which have the same static and short term representations but differ in their temporal arrangement.
+In order to make realistic assumptions about the importance of the different representations, the representation bias for all the underlying levels has to be eliminated. This is where many current datasets are failing.
+
+For the Diving48 Dataset the Representation Unbiased Dataset (RESOUND) collection framework was used to reduce this issue.
+
