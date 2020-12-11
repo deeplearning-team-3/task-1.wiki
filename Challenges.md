@@ -6,14 +6,14 @@
 * Regional-based CNNs represent one popular class of object detection frameworks; these methods consist of the generation of region proposals where objects are likely to be located followed by CNN processing to classify and further refine object locations. 
 * Fast R-CNN: provides a dramatic speed-up, but accuracy also improves because the classification and localization tasks are optimized using one unified multi-task loss function. 
 
-**Speed for real-time detection **
+**Speed for real-time detection**
 
 * Object detection algorithms need to not only accurately classify and localize important objects, they also need to be incredibly fast at prediction time to meet the real-time demands of video processing.
 * Fast R-CNN and Faster R-CNN aim to speed up the original R-CNN approach. R-CNN uses selective search to generate 2,000 candidate regions of interest (RoIs) and passes each RoI through a CNN base individually, which causes a massive bottleneck since the CNN processing is quite slow. Fast R-CNN instead sends the entire image through the CNN base just once and then matches the RoIs created with selective search to the CNN feature map, yielding a 20-fold reduction in processing time.
 * Despite these impressive improvements, videos are typically shot at at least 24 fps, meaning Faster R-CNN will likely not keep pace -> Solution: single-shot detector YOLO.
 * YOLO begins by laying out a grid over the image and allows each grid cell to detect a fixed number of objects of varying sizes. For each true object present in the image, the grid cell associated with the object’s center is responsible for predicting this object.
 
-**Multiple spatial scales and aspect ratios **
+**Multiple spatial scales and aspect ratios**
 
 * For many applications of object detection, items of interest may appear in a wide range of sizes and aspect ratios. Practitioners leverage several techniques to ensure detection algorithms are able to capture objects at multiple scales and views.
 * Anchor boxes: Instead of selective search, Faster R-CNN’s updated region proposal network uses a small sliding window across the image’s convolutional feature map to generate candidate RoIs. Multiple RoIs may be predicted at each position and are described relative to reference anchor boxes. The shapes and sizes of these anchor boxes are carefully chosen to span a range of different scales and aspect ratios.
@@ -24,6 +24,6 @@
 
 * The limited amount of annotated data currently available for object detection proves to be another substantial hurdle. Object detection datasets typically contain ground truth examples for about a dozen to a hundred classes of objects, while image classification datasets can include upwards of 100,000 classes.
 
-**Class imbalance **
+**Class imbalance**
 
 * Class imbalance proves to be an issue for most classification problems, and object detection is no exception.
