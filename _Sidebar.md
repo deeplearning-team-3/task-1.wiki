@@ -3,4 +3,5 @@
 3. [Challenges](https://github.com/deeplearning-team-3/task-1/wiki/Challenges)
 4. [Parameter explanation](https://github.com/deeplearning-team-3/task-1/wiki/Parameter-explanation)
 5. [Methods to avoid overfitting](https://github.com/deeplearning-team-3/task-1/wiki/Methods-to-avoid-overfitting)
-6. [List of references](https://github.com/deeplearning-team-3/task-1/wiki/List-of-references)
+6. [Model planning](https://github.com/deeplearning-team-3/task-1/wiki/Model-Planning)
+7. [List of references](https://github.com/deeplearning-team-3/task-1/wiki/List-of-references)
