@@ -26,5 +26,7 @@ Early Stopping ist eine Form der Regularisierung, während ein Modell mit einer 
 Im Fall von neuronalen Netzen bedeutet Data Augmentation einfach eine Erweiterung des Datensatzes, wodurch die Anzahl der im Datensatz vorhandenen Bilder erhöht wird. Einige der gängigen Image Augmentation Techniken sind Spiegeln, Verschieben, Drehen, Skalieren, Ändern der Helligkeit und Hinzufügen von Lärm. 
 
 5. Regularisierung 
+
 * L1 und L2 Regularisierung 
+
 “So which technique is better at avoiding overfitting? The answer is — it depends. If the data is too complex to be modelled accurately then L2 is a better choice as it is able to learn inherent patterns present in the data. While L1 is better if the data is simple enough to be modelled accurately. For most of the computer vision problems that I have encountered, L2 regularization almost always gives better results. However, L1 has an added advantage of being robust to outliers. So the correct choice of regularization depends on the problem that we are trying to solve.”
