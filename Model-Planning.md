@@ -39,3 +39,21 @@
   * Feature matrix wird umgeformt und unserem trainierten Modell übergeben, welches die Klasse vorher sagt
   * Mehrheitsentscheid über alle Bilder hinweg entscheidet die Klasse für das Video
   * Vorhergesagtes und tatsächliches Label werden in einem Array abgespeichert
+
+VGG16 Architektur:
+
+![image](https://user-images.githubusercontent.com/49101645/102100107-570d4200-3e29-11eb-8f64-b84440ac2dbd.png)
+
+V1 Architecture:
+
+![image](https://user-images.githubusercontent.com/49101645/102100306-9471cf80-3e29-11eb-93a8-4a5638863f24.png)
+
+V2 Architecture:
+
+![image](https://user-images.githubusercontent.com/49101645/102100415-b10e0780-3e29-11eb-859e-dc12c93af73b.png)
+
+Version 1 training:
+
+![image](https://user-images.githubusercontent.com/49101645/102100507-caaf4f00-3e29-11eb-873d-218cf22f56c4.png)
+
+![image](https://user-images.githubusercontent.com/49101645/102100565-ddc21f00-3e29-11eb-8b32-9c919339571b.png)
