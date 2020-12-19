@@ -25,3 +25,8 @@
 **Class imbalance**
 
 * Class imbalance proves to be an issue for most classification problems, and object detection is no exception.
+
+**Object Deformation**
+
+* different appearance of the same object
+* possible solution: The multi-scaled deformable convolutional neural network uses a new convolution method that has two offsets for image feature generation that are more sensitive to object deformation information. Additionally, the ability to detect objects that have geometrical deformations is improved. ([source](https://link.springer.com/article/10.1186%2Fs13673-020-00219-9))
