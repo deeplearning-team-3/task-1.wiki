@@ -30,3 +30,13 @@
 
 * different appearance of the same object
 * possible solution: The multi-scaled deformable convolutional neural network uses a new convolution method that has two offsets for image feature generation that are more sensitive to object deformation information. Additionally, the ability to detect objects that have geometrical deformations is improved. ([source](https://link.springer.com/article/10.1186%2Fs13673-020-00219-9))
+
+**Occlusion**
+* standard deep learning approaches that combine proposal networks with classification networks do not detect partially
+occluded objects robustly. Our experimental results demonstrate that this problem has two causes: 
+  1) Proposal networks are more strongly misguided the more context is occupied by the occluders. 
+  2) Classification networks do not classify partially occluded objects robustly.
+* possible solutions:
+  * CompositionalNets for object detection
+  * Robust bounding box voting
+  * Context-aware CompositionalNets ([source](https://arxiv.org/pdf/2005.11643.pdf))
