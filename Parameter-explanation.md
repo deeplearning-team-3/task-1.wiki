@@ -73,3 +73,51 @@ Recall = TP/TP + FN
 F1 Score = 2*(Recall*Precision)/(Recall + Precision)
 
 **Support**= The support is the number of samples of the true response that lie in that class.
+
+### Batch Size
+
+The batch size is the number of input data values that you are introducing at once in the model. It is very important while training, and secondary when testing.
+
+For a standard Machine Learning/Deep Learning algorithm, choosing a batch size will have an impact on several aspects:
+* The bigger the batch size , the more data you will feed at once in a model.
+* Thus, RAM memory consumption will be almost linear with batch size, and there will always be a limit based on your system specs and the size of your model above which your model will overflow.
+* The bigger the batch size , the faster you will loop over your dataset N times to perform training.
+* A bigger batch size will slow down your model training speed , meaning that it will take longer for your model to get one single update since that update depends on more data.
+* A bigger batch size will have more data to average towards the next update of the model, hence training should be smoother: smoother training/test accuracy curves.
+
+Note that the size of the data is only related to the batch size in the sense that the bigger the data, the smaller the maximum batch size becomes (limit set by RAM). The size of the model also has a similar relation. In practice, you should follow “in powers of 2 and the larger the better, provided that the batch fits into your (GPU) memory". 
+
+Like the number of epochs, batch size is a hyperparameter with no magic rule of thumb. Choosing a batch size that is too small will introduce a high degree of variance (noisiness) within each batch as it is unlikely that a small sample is a good representation of the entire dataset. Conversely, if a batch size is too large, it may not fit in memory of the compute instance used for training and it will have the tendency to overfit the data. It's important to note that batch size is influenced by other hyperparameters such as learning rate so the combination of these hyperparameters is as important as batch size itself.
+
+### Number of Epochs
+
+During each pass through the network, the weights are updated and the curve goes from underfitting, to optimal, to overfitting. There is no magic rule for choosing the number of epochs — this is a hyperparameter that must be determined before training begins.
+
+### Optimizers
+
+Optimierer aktualisieren die Gewichtsparameter, um die Verlustfunktion zu minimieren. 
+
+**Adam**
+
+Methode, die die individuelle adaptive Lernrate für jeden Parameter aus Schätzungen des ersten und zweiten Moments der Gradienten berechnet.
+* Adam ist rechnerisch effizient und benötigt nur sehr wenig Speicher
+* Der Adam-Optimierer ist einer der beliebtesten Algorithmen zur Optimierung des Gradient Descent
+* Adam wurde speziell für das  Training von deep neural networks entwickelt
+
+**SGD - Stochastic Gradient Descent**
+
+* Beim stochastischen Gradientenabstieg wird einen einzelnen Datenpunkt verendet, um den Gradienten zu berechnen und die Gewichte werden bei jeder Iteration aktualisiert 
+* Das Lernen ist viel schneller als bei der Batch-Gradientenabstieg
+* Redundanz bei der Berechnung wird entfernt, da jeweils eine Trainingsprobe zur Berechnung entnommen wird
+* Die Gewichte können für die neuen Datenmuster im laufenden Betrieb aktualisiert werden, da jeweils ein Trainingsmuster zur Berechnung entnommen wird
+* Nachteil: Da wir Gewichte häufig aktualisieren, schwankt die Kostenfunktion stark
+
+**Momentum**
+
+"Momentum helps accelerate Gradient Descent(GD) when we have surfaces that curve more steeply in one direction than in another direction."
+* Zum Aktualisieren der Gewichte wird der Gradient des aktuellen Schritts sowie der Gradient der vorherigen Zeitschritte verwendet.
+* Dies hilft uns, schneller zur Konvergenz zu gelangen.
+
+
+
+
