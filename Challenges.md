@@ -1,3 +1,5 @@
+### 1. Overall challenges - Video and Image Classification 
+
 **Dual priorities: object classification and localization** 
 * The goal is not only the object detection, but also the object localization, to determine the object’s position.
 * To address this issue, researchers most often use a multi-task loss function to penalize both misclassifications and localization errors.
@@ -39,4 +41,27 @@ occluded objects robustly. Our experimental results demonstrate that this proble
 * possible solutions:
   * CompositionalNets for object detection
   * Robust bounding box voting
-  * Context-aware CompositionalNets ([source](https://arxiv.org/pdf/2005.11643.pdf))
+  * Context-aware CompositionalNets 
+
+
+### 2. Challenges - Classification of Diving Clips from Continuous Video Footage
+
+#### Viewpoint Variation
+
+The problem of category-level object detection has been at the forefront of computer vision research in recent years. One of the main difficulties in the detection task stems from variability in the objects' appearance due to viewpoint variation (or equivalently pose variation). While most existing methods treat the detection task as that of 2D pattern recognition, there is an increasing interest in methods that explicitly account for view variation and that combine detection with pose estimation.
+
+* Viewpoint-aware object detection
+
+* Viewpoint estimation to reduce manual effort in labeling video or image data
+
+#### Background Clutter and Illumination
+
+Object detection in the presence of camera noise and with variable or unfavourable luminance conditions is still an active area of research. Object tracking in videos can be defined as the process of segmenting an object of interest from a sequence of video scenes. This process should keep track of its motion, orientation, occlusion and etc. in order to extract useful context information, which will be used on higher-level processes.
+
+To better deal with dynamic background conditions, an efficient threshold decision is inevitable. The Gaussianity test and Noise level estimation are some examples for efficient threshold decision.
+
+Robust background subtraction under sudden illumination changes is also a challenging problem. In the literature there are different methods to address this issue, one of which combines the Eigenbackground algorithm together with a statistical illumination model. The first algorithm is used to give a rough reconstruction of the input frame, while the second one improves the foreground segmentation. 
+
+**Eigen-background Algorithm**
+
+
