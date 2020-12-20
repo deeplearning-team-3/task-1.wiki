@@ -10,10 +10,5 @@
 - [ ] Frame-by-frame annotation of video recordings using deep neural networks
 <br>https://www.biorxiv.org/content/10.1101/2020.06.29.177261v1.full
 
-- [ ] Exploiting Feature and Class Relationships in Video Categorization with Regularized Deep Neural Networks
-<br>https://arxiv.org/pdf/1502.07209.pdf
-
-- [ ] Recognising Action as Clouds of Space-Time Interest Points
-<br>https://www.researchgate.net/publication/221362619_Recognising_action_as_clouds_of_space-time_interest_points
 - [ ] Dropout: A Simple Way to Prevent Neural Networks from Overfitting
-https://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf
+<br>https://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf
