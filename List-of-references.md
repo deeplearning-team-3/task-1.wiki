@@ -1,3 +1,5 @@
+Aiden Nibali; Zhen He; Stuart Morgan; Daniel Greenwood: Extraction and Classification of Diving Clips From Continuous Video Footage. Online verfügbar unter https://www.diva-portal.org/smash/get/diva2:1069116/FULLTEXT01.pdf, zuletzt geprüft am 20.12.2020.
+
 Artificial Intelligence Wiki (2020.000Z): Epochs, Batch Size, & Iterations. Online verfügbar unter https://docs.paperspace.com/machine-learning/wiki/epoch, zuletzt aktualisiert am 20.12.2020.000Z, zuletzt geprüft am 20.12.2020.336Z.
 
 Bravo, Mary J.; Farid, Hany: Object Recognition in Dense Clutter. Online verfügbar unter https://web.stanford.edu/~rqi/papers/render_for_cnn_iccv15.pdf, zuletzt geprüft am 20.12.2020.
@@ -18,9 +20,13 @@ Gilad Divon; Ayellet Tal: Viewpoint Estimation - Insights & Model. Online verfü
 
 Glasner, Daniel; Galun, Meirav; Alpert, Sharon; Basri, Ronen; Shakhnarovich, Gregory (2012): Viewpoint-aware object detection and continuous pose estimation. In: Image and Vision Computing 30 (12), S. 923–933. DOI: 10.1016/j.imavis.2012.09.006.
 
+Harvey, Matt (2020.000Z): Five video classification methods implemented in Keras and TensorFlow | by Matt Harvey | Coastline Automation. Online verfügbar unter https://blog.coast.ai/five-video-classification-methods-implemented-in-keras-and-tensorflow-99cad29cc0b5, zuletzt aktualisiert am 20.12.2020.000Z, zuletzt geprüft am 20.12.2020.966Z.
+
 J, Sukanyathara; Kuriakose, Alphonsa (7262014): Detection and Tracking of Multiple Objects in Cluttered Backgrounds with Occlusion Handling. In: Natarajan Meghanathan (Hg.): Fourth International Conference on Computer Science, Engineering and Applications (ICCSEA 2014), July 26 - 27, 2014 Chennai, India. Fourth International Conference on Computer Science, Engineering and Applications, July 26, 2014. International Conference on Computer Science, Engineering and Applications; ICCSEA: Academy & Industry Research Collaboration Center (AIRCC) (Computer science & information technology, 4,7b), S. 41–48, zuletzt geprüft am 20.12.2020.
 
 Kakaraparthi, Vishnu (2018): Xavier and He Normal (He-et-al) Initialization - Vishnu Kakaraparthi - Medium. In: Medium, 29.09.2018. Online verfügbar unter https://prateekvishnu.medium.com/xavier-and-he-normal-he-et-al-initialization-8e3d7a087528, zuletzt geprüft am 20.12.2020.350Z.
+
+Karlsson, Daniel: Classifying sport videos with deep neural networks. Online verfügbar unter https://www.diva-portal.org/smash/get/diva2:1069116/FULLTEXT01.pdf.
 
 Keras (2018.000Z): Initializations - Keras 1.2.2 Documentation. Online verfügbar unter https://faroit.com/keras-docs/1.2.2/initializations/, zuletzt aktualisiert am 11.04.2018.000Z, zuletzt geprüft am 20.12.2020.822Z.
 
