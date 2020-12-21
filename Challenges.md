@@ -57,7 +57,17 @@ The problem of category-level object detection has been at the forefront of comp
 
 * Viewpoint-aware object detection
 
+In the paper "Viewpoint-aware object detection and continuous pose estimation" from Daniel Glasner, Meirav Galun, Sharon Alpert, Ronen Basri and Gregory Shakhnarovich they describe an approach to category-level detection and viewpoint estimation for rigid 3D objects from single 2D images. In contrast to many existing methods, they directly integrate 3D reasoning with an appearancebased voting architecture. Their method  relies on a nonparametric representation of a joint distribution of shape and appearance of the object class. Our voting method employs a novel parameterization of joint detection
+and viewpoint hypothesis space, allowing efficient accumulation of evidence. They combine this with a re-scoring and refinement mechanism, using an ensemble of view-specific support vector machines. They evaluate the performance of the approach in detection and pose estimation of cars on a number of benchmark datasets. Finally
+they introduce the “Weizmann Cars ViewPoint” (WCVP) dataset, a benchmark for evaluating continuous pose estimation.
+
+The paper tries to solve the problem of category-level object detection and the variability of in the object's appearance due to viewpoint variation.
+
 * Viewpoint estimation to reduce manual effort in labeling video or image data
+
+The paper "Viewpoint Estimation—Insights & Model" from Gilad Divon and Ayellet Tal,
+Technion – Israel Institute of Technology addresses the problem of viewpoint estimation
+of an object in a given image. It presents five key insights and a CNN that is based on them. The network’s major properties are as follows.(i) The architecture jointly solves detection, classification, and viewpoint estimation. (ii) New types of data are added and trained on. (iii) A novel loss function, which takes into account both the geometry of the problem and the new types of data, is proposed. The proposed network allows a substantial boost in performance: from 36.1% gained by SOTA algorithms to 45.9%.
 
 #### Background Clutter and Illumination
 
