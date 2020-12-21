@@ -44,7 +44,12 @@ occluded objects robustly. Our experimental results demonstrate that this proble
 * possible solutions:
   * CompositionalNets for object detection
   * Robust bounding box voting
-  * Context-aware CompositionalNets 
+  * Context-aware CompositionalNets
+
+#### Intraclass variation
+* Deep classification networks perform exceeding well on closed datasets. However, they are not designed to function well in open sets. In open sets, it is possible to observe object classes that have never been seen during training.
+* a novel adverserial loss and an effective batch sampling strategy can simultaneously minimize intra-class
+distance and maximize inter-class distance.
 
 #### Viewpoint Variation
 
