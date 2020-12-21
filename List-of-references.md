@@ -10,6 +10,8 @@ Brownlee, Jason (2017): A Gentle Introduction to Mini-Batch Gradient Descent and
 
 Budhiraja, Amar: Dropout in (Deep) Machine learning. Online verfügbar unter https://medium.com/@amarbudhiraja/https-medium-com-amarbudhiraja-learning-less-to-learn-better-dropout-in-deep-machine-learning-74334da4bfc5.
 
+Chaitanya Mynepalli, Siva; Chakraborty, Satyaki; Madhok, Rishi: Eliminating Intra-class Variance in Classification Neural Networks with Adversarial Losses. Robotics Institute, Carnegie Mellon University. Online verfügbar unter https://arxiv.org/pdf/2005.11643.pdf.
+
 Data Science Stack Exchange (2020.000Z): Reason for square images in deep learning - Data Science Stack Exchange. Online verfügbar unter https://datascience.stackexchange.com/questions/16601/reason-for-square-images-in-deep-learning, zuletzt aktualisiert am 20.12.2020.000Z, zuletzt geprüft am 20.12.2020.571Z.
 
 Didugu, Chetana (2020): Ultimate Guide to Input shape and Model Complexity in Neural Networks. In: Towards Data Science, 17.06.2020. Online verfügbar unter https://towardsdatascience.com/ultimate-guide-to-input-shape-and-model-complexity-in-neural-networks-ae665c728f4b, zuletzt geprüft am 20.12.2020.045Z.
@@ -44,4 +46,4 @@ Thas, Robert John: Regularization in TensorFlow using Keras API. Online verfügb
 
 Vosters, L.P.J.; Shan, Caifeng; Gritti, Tommaso (2010): Background Subtraction under Sudden Illumination Changes. In: Seventh IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS), 2010. Aug. 29, 2010 - Sept. 1, 2010, Boston, Massachusetts, USA ; proceedings ; [including workshop papers. 2010 7th IEEE International Conference on Advanced Video and Signal Based Surveillance, 2010/08. IEEE Computer Society; IEEE Signal Processing Society; IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS); Workshop on Activity Monitoring by Multi-Camera Surveillance Systems (AMMCSS); Workshop on Multimedia Systems for Surveillance (MMSS); IEEE International Workshop on Performance Evaluation of Tracking and Surveillance (PETS). Piscataway, NJ: IEEE. Online verfügbar unter http://dx.doi.org/10.1109/AVSS.2010.72.
 
-
+Wang, Angtian; Sun, Yihong; Kortylewski, Adam; Yuille, Alan (2020): Robust Object Detection under Occlusion with Context-Aware CompositionalNets. Online verfügbar unter http://arxiv.org/pdf/2005.11643v2, zuletzt geprüft am 21.12.2020.
