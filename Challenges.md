@@ -46,6 +46,22 @@ occluded objects robustly. Our experimental results demonstrate that this proble
 
 ### 2. Challenges - Classification of Diving Clips from Continuous Video Footage
 
+#### Object Deformation
+
+* different appearance of the same object
+* possible solution: The multi-scaled deformable convolutional neural network uses a new convolution method that has two offsets for image feature generation that are more sensitive to object deformation information. Additionally, the ability to detect objects that have geometrical deformations is improved. ([source](https://link.springer.com/article/10.1186%2Fs13673-020-00219-9))
+
+#### Occlusion
+
+* standard deep learning approaches that combine proposal networks with classification networks do not detect partially
+occluded objects robustly. Our experimental results demonstrate that this problem has two causes: 
+  1) Proposal networks are more strongly misguided the more context is occupied by the occluders. 
+  2) Classification networks do not classify partially occluded objects robustly.
+* possible solutions:
+  * CompositionalNets for object detection
+  * Robust bounding box voting
+  * Context-aware CompositionalNets 
+
 #### Viewpoint Variation
 
 The problem of category-level object detection has been at the forefront of computer vision research in recent years. One of the main difficulties in the detection task stems from variability in the objects' appearance due to viewpoint variation (or equivalently pose variation). While most existing methods treat the detection task as that of 2D pattern recognition, there is an increasing interest in methods that explicitly account for view variation and that combine detection with pose estimation.
@@ -64,4 +80,4 @@ Robust background subtraction under sudden illumination changes is also a challe
 
 **Eigen-background Algorithm**
 
-
+A non pixel-level method has been proposed by N.M. Oliver, B. Rosario, and A.P. Pentland which uses an eigenspace to model the background. The key element of this method lies in its ability of learning the background model from unconstraint video sequences, even when they contain moving foreground objects. While previous approaches use pixel-level statistics, Eigen takes into account neighboring statistics. It thus has a more global definition on background which, hopefully, makes it more robust to unstable backgrounds.
