@@ -2,11 +2,12 @@
 
 1. [[Home]]
 2. [[Domain description]]
-3. [[Challenges]] 
-4. [[Parameter explanation]]
-5. [[Methods to avoid overfitting]]
-6. [[Model planning]]
-7. [[List of references]]
+3. [[Challenges]]
+4. [[Transfer Learning]]
+5. [[Parameter explanation]]
+6. [[Methods to avoid overfitting]]
+7. [[Model planning]]
+8. [[List of references]]
 
 # Distribution of roles
 
